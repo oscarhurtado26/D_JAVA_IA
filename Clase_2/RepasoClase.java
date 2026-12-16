@@ -28,6 +28,10 @@ public class RepasoClase {
         System.out.println("Tu nombre es: " + nombre +
             " con edad de: " + edad + " y estatura de: " + estatura
         );
+         
+        
+       
+
     }
     
 }
