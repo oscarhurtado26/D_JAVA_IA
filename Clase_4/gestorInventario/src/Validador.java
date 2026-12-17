@@ -1,6 +1,7 @@
 import java.util.Scanner;
 
 public class Validador {
+
     public static int leerEntero(Scanner sc, String mensaje) {
         while (true) {
             System.out.print(mensaje);
@@ -14,7 +15,7 @@ public class Validador {
             }
         }
     }
-    
+
     public static double leerDecimal(Scanner sc, String mensaje) {
         while (true) {
             System.out.print(mensaje);
