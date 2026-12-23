@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Clase_1/Clase_1.iml" filepath="$PROJECT_DIR$/Clase_1/Clase_1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Clase_3/Clase_3.iml" filepath="$PROJECT_DIR$/Clase_3/Clase_3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Clase_4/Clase_4.iml" filepath="$PROJECT_DIR$/Clase_4/Clase_4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Clase_5/Clase_5.iml" filepath="$PROJECT_DIR$/Clase_5/Clase_5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Clase_6/Clase_6.iml" filepath="$PROJECT_DIR$/Clase_6/Clase_6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Clase_8/Clase_8.iml" filepath="$PROJECT_DIR$/Clase_8/Clase_8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dev_Senior_Code.iml" filepath="$PROJECT_DIR$/Dev_Senior_Code.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Taller/Taller.iml" filepath="$PROJECT_DIR$/Taller/Taller.iml" />
+    </modules>
+  </component>
+</project>

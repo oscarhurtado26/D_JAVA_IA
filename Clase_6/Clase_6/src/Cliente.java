@@ -18,6 +18,6 @@ public class Cliente extends Usuario implements Notificable, Facturar{
 
     @Override
     public String hacerFactura(String mensaje) {
-        return "haicnedo factura";
+        return "haciendo factura";
     }
 }
