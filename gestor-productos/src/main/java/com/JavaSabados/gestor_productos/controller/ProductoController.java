@@ -9,7 +9,6 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/productos")
 public class ProductoController {
-
     private final ProductoService productoService;
 
     public ProductoController(ProductoService productoService) {
@@ -19,6 +18,12 @@ public class ProductoController {
     @GetMapping
     public List<Producto> obtenerProductos() {
         return productoService.listarProductos();
+    }
+
+    @GetMapping("/categoria/{categoriaId}")
+    public List<Producto> obtenerPorCategoria(
+            @PathVariable Long categoriaId) {
+        return productoService.listarPorCategoria(categoriaId);
     }
 
     @PostMapping
