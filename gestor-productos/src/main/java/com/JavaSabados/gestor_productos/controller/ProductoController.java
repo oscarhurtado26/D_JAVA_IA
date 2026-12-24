@@ -1,5 +1,6 @@
 package com.JavaSabados.gestor_productos.controller;
 
+import com.JavaSabados.gestor_productos.dto.ProductoDTO;
 import com.JavaSabados.gestor_productos.model.Producto;
 import com.JavaSabados.gestor_productos.service.ProductoService;
 import org.springframework.web.bind.annotation.*;
@@ -16,18 +17,25 @@ public class ProductoController {
     }
 
     @GetMapping
-    public List<Producto> obtenerProductos() {
-        return productoService.listarProductos();
+    public List<ProductoDTO> obtenerProductos() {
+        return productoService.listarProductos()
+                .stream()
+                .map(ProductoDTO::new)
+                .toList();
     }
 
     @GetMapping("/categoria/{categoriaId}")
-    public List<Producto> obtenerPorCategoria(
+    public List<ProductoDTO> obtenerPorCategoria(
             @PathVariable Long categoriaId) {
-        return productoService.listarPorCategoria(categoriaId);
+        return productoService.listarPorCategoria(categoriaId)
+                .stream()
+                .map(ProductoDTO::new)
+                .toList();
     }
 
     @PostMapping
-    public Producto crearProducto(@RequestBody Producto producto) {
-        return productoService.agregarProducto(producto);
+    public ProductoDTO crearProducto(@RequestBody Producto producto) {
+        Producto guardado = productoService.agregarProducto(producto);
+        return new ProductoDTO(guardado);
     }
 }
